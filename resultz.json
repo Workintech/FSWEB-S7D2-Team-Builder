@@ -1,0 +1,120 @@
+{
+  "numTotalTestSuites": 1,
+  "numPassedTestSuites": 1,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 6,
+  "numPassedTests": 0,
+  "numFailedTests": 6,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "startTime": 1704273536640,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " App jsx'e Reactstrap için bootstrap css'i eklenmiş",
+          "status": "failed",
+          "title": "App jsx'e Reactstrap için bootstrap css'i eklenmiş",
+          "duration": 12,
+          "failureMessages": [
+            "expected false to be true // Object.is equality"
+          ],
+          "location": {
+            "line": 25,
+            "column": 64
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " App jsx'de kullanıcılar için state tanımlanmış",
+          "status": "failed",
+          "title": "App jsx'de kullanıcılar için state tanımlanmış",
+          "duration": 2,
+          "failureMessages": [
+            "expected false to be true // Object.is equality"
+          ],
+          "location": {
+            "line": 29,
+            "column": 38
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " App jsx'de kullanıcılar için state'de başlangıç değeri boş array yapılmış",
+          "status": "failed",
+          "title": "App jsx'de kullanıcılar için state'de başlangıç değeri boş array yapılmış",
+          "duration": 2,
+          "failureMessages": [
+            "expected false to be true // Object.is equality"
+          ],
+          "location": {
+            "line": 33,
+            "column": 41
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " App.jsx'de SideBar component'ine prop olarak kullanıcılar gönderiliyor.",
+          "status": "failed",
+          "title": "App.jsx'de SideBar component'ine prop olarak kullanıcılar gönderiliyor.",
+          "duration": 1,
+          "failureMessages": [
+            "expected true not to be true // Object.is equality"
+          ],
+          "location": {
+            "line": 37,
+            "column": 42
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " App.jsx'de Main component'ine kayıtlı kullanıcıyı kullanıcılar listesine eklemek için gerekli prop  gönderiliyor.",
+          "status": "failed",
+          "title": "App.jsx'de Main component'ine kayıtlı kullanıcıyı kullanıcılar listesine eklemek için gerekli prop  gönderiliyor.",
+          "duration": 2,
+          "failureMessages": [
+            "expected true not to be true // Object.is equality"
+          ],
+          "location": {
+            "line": 41,
+            "column": 39
+          }
+        },
+        {
+          "ancestorTitles": [
+            ""
+          ],
+          "fullName": " Form doldurulunca kullanıcı kayıt oluyor",
+          "status": "failed",
+          "title": "Form doldurulunca kullanıcı kayıt oluyor",
+          "duration": 7,
+          "failureMessages": [
+            "Unable to find an element with the placeholder text of: /Çalışanın tam adı ve soyadı/i\n\nIgnored nodes: comments, script, style\n\u001b[36m<body>\u001b[39m\n  \u001b[36m<div>\u001b[39m\n    \u001b[36m<header>\u001b[39m\n      \u001b[36m<h1>\u001b[39m\n        \u001b[0mTeam Builder\u001b[0m\n      \u001b[36m</h1>\u001b[39m\n    \u001b[36m</header>\u001b[39m\n    \u001b[36m<div\u001b[39m\n      \u001b[33mclass\u001b[39m=\u001b[32m\"content-section\"\u001b[39m\n    \u001b[36m>\u001b[39m\n      \u001b[36m<div\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"side-container\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[36m<h2>\u001b[39m\n          \u001b[0mUsers\u001b[0m\n        \u001b[36m</h2>\u001b[39m\n        \u001b[0mkullanıcılar burada listelenmeli\u001b[0m\n      \u001b[36m</div>\u001b[39m\n      \u001b[36m<div\u001b[39m\n        \u001b[33mclass\u001b[39m=\u001b[32m\"products-container\"\u001b[39m\n      \u001b[36m>\u001b[39m\n        \u001b[0mForm buraya gelmeli\u001b[0m\n      \u001b[36m</div>\u001b[39m\n    \u001b[36m</div>\u001b[39m\n    \u001b[36m<footer>\u001b[39m\n      \u001b[36m<p>\u001b[39m\n        \u001b[0mCopyright @ 2023\u001b[0m\n      \u001b[36m</p>\u001b[39m\n    \u001b[36m</footer>\u001b[39m\n  \u001b[36m</div>\u001b[39m\n\u001b[36m</body>\u001b[39m"
+          ],
+          "location": {
+            "line": 37,
+            "column": 19
+          }
+        }
+      ],
+      "startTime": 1704273546960,
+      "endTime": 1704273546986,
+      "status": "failed",
+      "message": "",
+      "name": "/home/projects/vitejs-vite-9n7bmz/src/__tests__/index.test.jsx"
+    }
+  ]
+}
